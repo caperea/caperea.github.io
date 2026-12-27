@@ -3,57 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Gifsky Privacy Policy: video-to-GIF conversion stays on your device with no accounts, ads, tracking, or analytics.">
+  <meta name="description" content="How Gifsky handles selected videos, Live Photos, temporary files, saved GIFs, Photos access, and support email on iPhone and iPad.">
   <title>Gifsky Privacy Policy</title>
   <style>
-    :root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    body { margin: 0; background: #0b1020; color: #f5f7fb; line-height: 1.65; }
-    main { max-width: 760px; margin: auto; padding: 64px 24px 96px; }
-    .brand { display: inline-flex; color: #9ed3ff; text-decoration: none; font-weight: 700; letter-spacing: .08em; }
-    h1 { font-size: clamp(2.4rem, 7vw, 4rem); line-height: 1.05; margin: 48px 0 8px; }
-    h2 { margin-top: 40px; }
-    .meta { color: #aeb8cf; }
-    .lede { font-size: 1.2rem; color: #dbe4f5; }
-    a { color: #79c5ff; }
-    .card { margin-top: 40px; padding: 20px; border: 1px solid #33415f; border-radius: 18px; background: #121a2d; }
-    footer { margin-top: 64px; color: #8490a8; }
+    :root {
+      color-scheme: light dark;
+      --paper: #fbfaf6; --ink: #19191d; --body: #42444b; --rule: #d6d7d5; --accent: #064eb6;
+      font: 106.25%/1.62 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--paper); color: var(--body);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #141519; --ink: #fcfaf4; --body: #c6c9d2; --rule: #383b44; --accent: #92c5ff; }
+    }
+    body { max-width: 43rem; margin: auto; padding: 0 clamp(1.15rem, 5vw, 3rem); overflow-wrap: anywhere; }
+    header, footer, .brand { display: flex; align-items: center; gap: .55rem; }
+    header, footer { justify-content: space-between; flex-wrap: wrap; padding: 1.25rem 0; }
+    header { border-bottom: 1px solid var(--rule); }
+    footer { margin-top: 3.25rem; border-top: 1px solid var(--rule); font-size: .9rem; }
+    .brand { font-size: 1.28rem; font-weight: 750; letter-spacing: -.045em; color: var(--ink); }
+    a { color: var(--accent); text-underline-offset: .18em; }
+    a:hover { text-decoration-thickness: 2px; }
+    :focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 3px; }
+    h1, h2, strong { color: var(--ink); }
+    h1, h2 { line-height: 1.1; text-wrap: balance; }
+    h1 { margin: clamp(2.5rem, 7vw, 4rem) 0 .75rem; font-size: clamp(2.3rem, 7.5vw, 4rem); letter-spacing: -.055em; }
+    h2 { margin: 2.25rem 0 .65rem; font-size: 1.35rem; letter-spacing: -.025em; }
+    p { margin: 0 0 .85rem; }
+    .lead { max-width: 38rem; font-size: 1.16rem; line-height: 1.5; }
+    .date { margin-bottom: 1.6rem; font-size: .94rem; }
+    li + li { margin-top: .4rem; }
+    ul { padding-left: 1.2rem; }
   </style>
 </head>
 <body>
+<header>
+  <span class="brand">
+    <svg aria-hidden="true" width="36" height="36" viewBox="0 0 40 40">
+      <rect width="40" height="40" rx="10" fill="#19191d"/>
+      <path fill="#e9ecea" d="M2 12Q2 2 11 2H12V12ZM2 14H12V24H2ZM14 26H24V38H14ZM26 26H38Q38 29 37 31H26Z"/>
+      <path fill="#e8311a" d="M14 2H28Q38 2 38 12V24H14Z"/>
+      <path fill="#064eb6" d="M2 26H12V38Q2 38 2 28Z"/>
+      <path fill="#f2c62a" d="M26 33H36Q34 38 26 38Z"/>
+    </svg>
+    Gifsky
+  </span>
+  <a href="../support/">Support</a>
+</header>
 <main>
-  <a class="brand" href="../support/">GIFSKY</a>
   <h1>Privacy Policy</h1>
-  <p class="meta">Last updated: August 23, 2026</p>
-  <p class="lede">Gifsky turns videos into GIFs on your device. We do not operate user accounts or data servers, and Gifsky does not use advertising, tracking, or third-party analytics.</p>
+  <p class="date">Last updated <time datetime="2026-12-28">December 28, 2026</time></p>
+  <p class="lead">Gifsky edits videos and Live Photos, estimates file sizes, and creates GIFs on your device. Gifsky does not upload your media to us.</p>
 
   <h2>Media you choose</h2>
-  <p>Gifsky receives only the video you select through Apple’s system Photos picker. The app copies that selected video into its private app container so it can preview, trim, and convert the video locally. Gifsky does not upload your video or generated GIF to a developer server.</p>
+  <p>Apple’s Photos picker gives Gifsky access to the item you select. You can make GIFs without granting access to your entire photo library. If the item is in iCloud Photos, Apple may download it to your device.</p>
+  <p>Gifsky makes a temporary copy of the selected video or the motion clip from a Live Photo. It uses the copy for previews, editing, size estimates, and conversion. Your original stays unchanged. When you finish editing and the copy is no longer in use, Gifsky tries to remove it.</p>
 
-  <h2>Generated GIFs</h2>
-  <p>Generated GIFs and gallery information are stored locally in Gifsky’s app container. They leave the app only when you choose a system share, copy, or Save to Photos action. A third-party destination you select is governed by that destination’s own privacy policy.</p>
+  <h2>Your gallery and deletion</h2>
+  <p>Gifsky stores finished GIFs and gallery information, including file names and creation dates, in its local app storage. You can delete GIFs from the gallery. Deleting the app normally removes its local files and gallery information.</p>
+  <p>Deleting a GIF or the app leaves copies you saved or shared elsewhere intact. You can manage those copies in Photos, Files, or the destination app.</p>
 
-  <h2>Photos access</h2>
-  <p>Video selection uses Apple’s privacy-preserving Photos picker. Gifsky requests add-only Photos permission only when you choose Save to Photos.</p>
-
-  <h2>Accounts, analytics, advertising, and tracking</h2>
+  <h2>Photos, copying, and sharing</h2>
   <ul>
-    <li>Gifsky does not require or provide a user account.</li>
-    <li>Gifsky does not include advertising or third-party analytics SDKs.</li>
-    <li>Gifsky does not track you across apps or websites.</li>
-    <li>Gifsky does not sell personal data.</li>
+    <li>When you choose <strong>Save to Photos</strong>, Gifsky asks for permission to add a copy to your library. This add-only permission does not let Gifsky browse your photos. You can change it in Settings under Privacy &amp; Security → Photos.</li>
+    <li><strong>Copy</strong> puts the GIF on the system clipboard so you can paste it into another app.</li>
+    <li><strong>Share</strong> lets you choose a destination using the system share sheet. That service’s privacy policy applies to the copy you send.</li>
   </ul>
 
-  <h2>Data control and retention</h2>
-  <p>You can delete individual GIFs from the gallery. Deleting Gifsky normally removes videos, GIFs, and metadata stored inside its app container. Copies you previously saved to Photos, Files, or another app are not removed by deleting Gifsky.</p>
+  <h2>Accounts, advertising, and analytics</h2>
+  <p>Gifsky has no accounts, ads, or third-party analytics. We do not sell personal data or track you across apps or websites.</p>
+  <p>Apple may process App Store activity, crash reports, and diagnostics according to your device settings and <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</p>
 
-  <h2>Apple services</h2>
-  <p>Apple may process App Store, crash, or diagnostic information according to your device settings and Apple’s privacy policy. Gifsky does not receive that information through its own server.</p>
+  <h2>Support email and privacy questions</h2>
+  <p>If you email us, we receive your email address, message, and any attachments you choose to include. We use that information to respond to your request. You can ask us to delete your correspondence or send privacy questions to <a href="mailto:badtoyx@gmail.com?subject=Gifsky%20Privacy">badtoyx@gmail.com</a>.</p>
 
-  <h2>Changes</h2>
-  <p>If Gifsky materially changes how it handles data, this policy and its “Last updated” date will be updated before the new practice is represented in the App Store.</p>
-
-  <div class="card"><strong>Contact</strong><br>For privacy questions, email <a href="mailto:badtoyx@gmail.com">badtoyx@gmail.com</a> or visit <a href="../support/">Gifsky Support</a>.</div>
-  <footer>© 2026 Caperea · Gifsky</footer>
+  <h2>Changes to this policy</h2>
+  <p>If Gifsky’s data practices change, we’ll update this page and the date above.</p>
 </main>
+<footer>
+  <span>© 2026 Caperea</span>
+  <a href="../support/">Gifsky Support</a>
+</footer>
 </body>
 </html>
